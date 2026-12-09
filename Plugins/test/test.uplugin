@@ -18,7 +18,7 @@
 		{
 			"Name": "test",
 			"Type": "Runtime",
-			"LoadingPhase": "Default"
+			"LoadingPhase": "EarliestPossible"
 		}
 	],
 	"LocalizationTargets": [

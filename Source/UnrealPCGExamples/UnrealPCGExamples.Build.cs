@@ -13,6 +13,7 @@ public class UnrealPCGExamples : ModuleRules
 		PrivateDependencyModuleNames.AddRange(new string[] { 
 			"Slate",
 			"SlateCore",
+			"test",
 		});
 
 		// Uncomment if you are using Slate UI

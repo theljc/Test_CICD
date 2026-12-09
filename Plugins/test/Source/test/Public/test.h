@@ -11,4 +11,11 @@ public:
 	/** IModuleInterface implementation */
 	virtual void StartupModule() override;
 	virtual void ShutdownModule() override;
+
+	void DisableMyPluginDebug();
+	
+	void TestAdd(FAssetRegistryTagsContext Context);
+
+	FDelegateHandle OnGetExtraObjectTagsHandle;
+
 };

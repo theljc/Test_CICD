@@ -45,6 +45,11 @@ public:
 
 	UFUNCTION(BlueprintPure, Category = "State Machine")
 	const UVFStateBase* GetCurrentState() const { return CurrentState; }
+	
+	/** 123abc
+	 * 
+	 */
+	UFUNCTION(BlueprintPure, Category = "State Machine")
 	UVFStateBase* GetMutableCurrentState() { return CurrentState; }
 	
 private:

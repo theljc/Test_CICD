@@ -26,6 +26,7 @@ public class test : ModuleRules
 			new string[]
 			{
 				"Core",
+				"DeveloperSettings", "ModelViewViewModel"
 				// ... add other public dependencies that you statically link with here ...
 			}
 			);
@@ -38,6 +39,9 @@ public class test : ModuleRules
 				"Engine",
 				"Slate",
 				"SlateCore",
+				"Projects",
+				"InputCore",
+				"UnrealEd",
 				// ... add private dependencies that you statically link with here ...	
 			}
 			);

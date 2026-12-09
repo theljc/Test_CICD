@@ -11,11 +11,16 @@ ATestActor::ATestActor()
 
 }
 
+void ATestActor::SaveTestConfigName()
+{
+	TryUpdateDefaultConfigFile();
+}
+
 // Called when the game starts or when spawned
 void ATestActor::BeginPlay()
 {
 	Super::BeginPlay();
-	
+
 }
 
 // Called every frame
